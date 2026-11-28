@@ -1,0 +1,5 @@
+sample.txt
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+gemini_api_test.ipynb

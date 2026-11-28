@@ -1,0 +1,107 @@
+[삼성닷컴 신규/단종 모니터링] 주방가전 > 냉장고
+실행일시 : 2026-11-28 15:25:42
+대상 URL : https://www.samsung.com/sec/refrigerators/all-refrigerators/
+기준 DB  : 삼성닷컴Product_DB.xlsx (132개, 수집 2026-08-29 00:20:21)
+현재     : 139개 (페이지 결과수 139)
+
+■ 신규 49건
+  - RM90H64P2W       602L         Bespoke AI 패밀리허브 4도어 키친핏 Max 602L (AI 푸드매니저, 오토도어)
+  - RM80F64L2X       611L         Bespoke AI 하이브리드 4도어 키친핏 Max 611L (푸드 쇼케이스)
+  - RM70F90M1GD      902L         Bespoke AI 냉장고 4도어 902L
+  - RM80F91H1X       874L         Bespoke AI 하이브리드 4도어 874L (오토오픈도어)
+  - RM70F90M2D       902L         Bespoke AI 냉장고 4도어 902L
+  - RM70H63R1A       640L         Bespoke AI 냉장고 4도어 키친핏 Max 640L
+  - RM70H91R1X       901L         Bespoke AI 하이브리드 4도어 901L (UV탈취)
+  - RM90F64E2W       602L         Bespoke AI 패밀리허브 4도어 키친핏 Max 602L (AI 푸드매니저, 오토오픈도어)
+  - RM90H91B1W       864L         Bespoke AI 패밀리허브 4도어 864L (AI 푸드매니저, 오토도어)
+  - RR40C7905AP      409L         Bespoke AI 냉장고 1도어 키친핏 409L (좌열림, 냉장전용)
+  - RR40C7985AP      409L         Bespoke AI 냉장고 1도어 키친핏 409L (좌열림, 냉장전용)
+  - RR40C8995APG     408L         Infinite AI 냉장고 1도어 키친핏 408L (좌열림, 냉장전용)
+  - RR40C9981APG     386L         Infinite AI 정수기 냉장고 1도어 키친핏 386L (좌열림, 냉장전용)
+  - RR70H39G10       380L         Bespoke AI 냉장고 1도어 키친핏 380L (좌열림/열림방향 가변, 냉장전용)
+  - RZ24C58G0AP      240L         Bespoke AI 변온 냉동고 1도어 키친핏 240L (우열림)
+  - RZ34C7805AP      347L         Bespoke AI 냉동고 1도어 키친핏 347L (우열림, 냉동전용)
+  - RZ34C7855AP      347L         Bespoke AI 냉동고 1도어 키친핏 347L (우열림, 냉동전용)
+  - RZ34C8865APG     347L         Infinite AI 냉동고 1도어 키친핏 347L (우열림, 냉동전용)
+  - RZ38C9891APG     379L         Infinite AI 냉동고 1도어 키친핏 379L (우열림, 냉동전용)
+  - RZ70H32UN0       318L         Bespoke AI 냉동고 1도어 키친핏 318L (우열림/열림방향 가변, 냉동전용)
+  - RM70F63M42A      636/420L     Bespoke AI 냉장고+김치플러스 4도어 키친핏 Max 636/420L
+  - RM70F63M74C1A    636/313L     Bespoke AI 냉장고 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 636/313L
+  - RM70F63R42A      640/420L     Bespoke AI 냉장고+김치플러스 4도어 키친핏 Max 640/420L
+  - RM70F63R74C1A    640/313L     Bespoke AI 냉장고 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 640/313L
+  - RM70H6342AA      640/420L     Bespoke AI 냉장고+김치플러스 4도어 키친핏 Max 640/420L
+  - RM70H63R74C1A    640/313L     Bespoke AI 냉장고 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 640/313L
+  - RM80F6442EA      611/420L     Bespoke AI 하이브리드+김치플러스 4도어 키친핏 Max 611/420L
+  - RM80F647441W     611/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 611/313L
+  - RM80F647441XJ    611/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 611/313L
+  - RM80F6474B1A     611/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 611/313L
+  - RM80H6442AA      609/418L     Bespoke AI 하이브리드+김치플러스 4도어 키친핏 Max 609/418L
+  - RM80H647441A     609/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 609/313L
+  - RM90H6442WW      602/418L     Bespoke AI 패밀리허브+김치플러스 4도어 키친핏 Max 602/418L
+  - RM90H647441W     602/313L     Bespoke AI 패밀리허브 4도어 키친핏 Max+Bespoke 김치플러스 3도어 602/313L
+  - RR40C798501A     347/409/347L Bespoke AI 냉동고+냉장고+김치플러스 1도어 키친핏 347/409/347L
+  - RR40C8995APA1D   347/408/347L Infinite AI 냉동고+냉장고+김치플러스 1도어 키친핏 347/408/347L
+  - RM70F33B1AA      623/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 623/313L
+  - RM70F6442AA      623/420L     Bespoke AI 하이브리드+김치플러스 4도어 키친핏 Max 623/420L
+  - RM90F6442WW      602/418L     Bespoke AI 패밀리허브+김치플러스 4도어 키친핏 Max 602/418L
+  - RM70F33C101      623/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 623/313L
+  - RM80F6433AA      611/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 611/313L
+  - RM70F33GDAB      623/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+Bespoke 김치플러스 3도어 키친핏 623/313L
+  - RR70H39G1001     380L         Bespoke AI 냉장고 1도어 키친핏 380L (좌열림/열림방향 가변, 냉장전용)
+  - RZ70H32UN0011    318L         Bespoke AI 냉동고 1도어 키친핏 318L (우열림/열림방향 가변, 냉동전용)
+  - RR40C9981APA11   386/379/404L Infinite AI 정수기 냉장고+냉동고+김치플러스 1도어 키친핏 386/379/404L+수납존
+  - RM70H90R1ZGD     905L         Bespoke AI 냉장고 4도어 905L
+  - RM80F6442AA      611/418L     Bespoke AI 하이브리드+김치플러스 4도어 키친핏 Max 611/418L
+  - RM70F91RM94U1A   901/583L     Bespoke AI 하이브리드+김치플러스 4도어 901/583L
+  - RM90R294U1ZDRQ   905/583L     Bespoke AI 냉장고+김치플러스 4도어 905/583L
+
+■ 단종 42건
+  - RM80F64L2A       611L         Bespoke AI 하이브리드 4도어 키친핏 Max 611L (푸드 쇼케이스)
+  - RM70F90M1ZD      902L         Bespoke AI 냉장고 4도어 902L
+  - RR40C7805AP      409L         Bespoke AI 냉장고 1도어 키친핏 409L (우열림, 냉장전용)
+  - RZ34C7905AP      347L         Bespoke AI 냉동고 1도어 키친핏 347L (좌열림, 냉동전용)
+  - RR40C7885AP01    409L         Bespoke AI 냉장고 1도어 키친핏 409L (우열림, 냉장전용)
+  - RR40C7985AP01    409L         Bespoke AI 냉장고 1도어 키친핏 409L (좌열림, 냉장전용)
+  - RZ24C58G0A01FK   240L         Bespoke AI 변온 냉동고 1도어 키친핏 240L (우열림)
+  - RZ24C59G0APSW    240L         Bespoke AI 변온 냉동고 1도어 키친핏 240L (좌열림)
+  - RZ34C7955APW6    347L         Bespoke AI 냉동고 1도어 키친핏 347L (좌열림, 냉동전용)
+  - RM80F6442AA      611/418L     Bespoke AI 하이브리드 4도어 키친핏 Max+김치플러스 4도어 키친핏 Max 611/418L
+  - RR40C7905AP01    409L         Bespoke AI 냉장고 1도어 키친핏 409L (좌열림, 냉장전용)
+  - RM90H64P2W       602L         Bespoke AI 패밀리허브 4도어 키친핏 Max 602L (22.5cm, AI 푸드매니저)
+  - RM70F90M2A       902L         Bespoke AI 냉장고 4도어 902L
+  - RM80F91H1W       874L         Bespoke AI 하이브리드 4도어 874L (오토오픈도어)
+  - RM90F64E2W       602L         Bespoke AI 하이브리드 4도어 키친핏 Max 602L (AI 홈)
+  - RM90F91B1W       864L         Bespoke AI 패밀리허브 4도어 864L (AI 비전 인사이드)
+  - RM90F91D1W       864L         Bespoke AI 하이브리드 4도어 864L (AI 홈)
+  - RM90H91B1W       864L         Bespoke AI 패밀리허브 4도어 864L (81.2cm, AI 푸드매니저)
+  - RR40C9981APAA1   386/379/404L Infinite AI 정수기 냉장고+냉동고+김치플러스 1도어 키친핏 386/379/404L
+  - RR40C8995AW6FK   408L         Infinite AI 냉장고 1도어 키친핏 408L (좌열림, 냉장전용)
+  - RZ34C8865AW6FK   347L         Infinite AI 냉동고 1도어 키친핏 347L (우열림, 냉동전용)
+  - RZ38C9891APGW6   379L         Infinite AI 냉동고 1도어 키친핏 379L (우열림, 냉동전용)
+  - RM70F33B1AA      623/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+김치플러스 3도어 키친핏 623/313L
+  - RM70F6442AA      623/420L     Bespoke AI 하이브리드 4도어 키친핏 Max+김치플러스 4도어 키친핏 Max 623/420L
+  - RM90F6442WW      602/418L     Bespoke AI 하이브리드 4도어 키친핏 Max+김치플러스 4도어 키친핏 Max 602/418L
+  - RM70F33C101      623/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+김치플러스 3도어 키친핏 623/313L
+  - RM80F6433AA      611/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+김치플러스 3도어 키친핏 611/313L
+  - RM70F33GDAB      623/313L     Bespoke AI 하이브리드 4도어 키친핏 Max+김치플러스 3도어 키친핏(메탈쿨링) 623/313L
+  - RF10B9965APG     900L         Infinite Line 냉장고 4도어 900L (오토 듀얼 아이스/칵테일&큐브)
+  - RR40B9981APK     386L         Infinite Line 냉장고 1도어 키친핏 386L (좌열림, 냉장전용)
+  - CRFD-1762        1643L        업소용 냉장고 1643L
+  - CFD-1144         1087L        업소용 냉동고 1087L (냉동전용)
+  - CRFD-1142        1049L        업소용 냉장고 1049L
+  - RF60DB9KF1W6     615L         Bespoke AI 냉장고 4도어 키친핏 615L (UV탈취)
+  - RF85B92313Y      865L         Bespoke AI 냉장고 4도어 865L (UV탈취)
+  - RF85C91DE01      870L         Bespoke AI 냉장고 4도어 870L (에너지효율 초절전)
+  - RF90DG9111S9     902L         Bespoke AI 냉장고 4도어 902L
+  - RT19T3007GS      203L         냉장고 203L
+  - RT50T6035WW      499L         냉장고 499 L
+  - RM70F91RM94U1A   901/583L     Bespoke AI 하이브리드 4도어+김치플러스 4도어 901/583L
+  - RM90R294U1ZDRQ   905/583L     Bespoke AI 냉장고 4도어+김치플러스 4도어 905/583L
+  - RZ34C8865APGA1   347L         Infinite AI 냉동고 1도어 키친핏 347L (우열림, 냉동전용)
+
+※ 모델명은 같고 상품명 표기만 바뀐 건 (신규·단종 양쪽에 포함) : RM70F33B1AA, RM70F33C101, RM70F33GDAB, RM70F6442AA, RM70F91RM94U1A, RM80F6433AA, RM80F6442AA, RM90F6442WW, RM90F64E2W, RM90H64P2W, RM90H91B1W, RM90R294U1ZDRQ
+
+■ 출력 파일
+  - 변경사항\변경사항.csv (91행 추가)
+  - 삼성닷컴Product_DB_2026_11_28.csv / 삼성닷컴Product_DB_2026_11_28.xlsx
+  - 삼성닷컴Monitoring_report_2026_11_28.txt
